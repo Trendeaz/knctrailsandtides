@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+
+  <meta name="theme-color" content="#14291f">
+
+  <meta name="description"
+        content="K&C Trails & Tides Travel Co.
+        Explore our upcoming adventures and register online.">
+
+  <title>K&C Trails & Tides Travel Co.</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #14291f;
+      font-family: Arial, sans-serif;
+    }
+
+    iframe {
+      display: block;
+      width: 100%;
+      height: 100%;
+      height: 100dvh;
+      border: none;
+      background: #ffffff;
+    }
+  </style>
+</head>
+
+<body>
+
+  <iframe
+    src="https://script.google.com/macros/s/AKfycbyrUn5__iWN9yxi033C_xrb3ginD7vcE_3aZlz05FOjptmMoNxmjjGAKjlJieNFtof9/exec"
+    title="K&C Trails & Tides Travel Co."
+    allowfullscreen>
+  </iframe>
+
+</body>
+</html>
